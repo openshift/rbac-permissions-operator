@@ -4,11 +4,15 @@ reviewers:
 - Tafhim
 - tkong-redhat
 - srep-functional-team-thor
+- rosa-services-ams
 
 approvers:
 - srep-functional-team-thor
 - rosa-staff-engineers
+- rosa-services-ams
 
 maintainers:
 - ravitri
 - smarthall
+- bhushanthakur93
+- cambelem
